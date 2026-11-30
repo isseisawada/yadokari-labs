@@ -45,5 +45,29 @@
     "participants": [],
     "invoice_number": "T6010401050876",
     "receipt_path": "inputs_202611/web_receipts/mail_1a21643f1f1c3289_1.pdf"
+  },
+  {
+    "date": "2026-11-26",
+    "vendor": "Kiss&Fly（航空券・ANA NH645 羽田→熊本）",
+    "amount": 21726,
+    "kind": "receipt",
+    "account": "飛行機",
+    "description": "",
+    "trip": "熊本出張",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/web_receipts/kissandfly_8ZEBN5Z3_HND-KMJ_20261126.pdf"
+  },
+  {
+    "date": "2026-11-29",
+    "vendor": "Kiss&Fly（航空券・JAL JL628 熊本→羽田）",
+    "amount": 21250,
+    "kind": "receipt",
+    "account": "飛行機",
+    "description": "",
+    "trip": "熊本出張",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/web_receipts/kissandfly_IEDVXWEP_KMJ-HND_20261129.pdf"
   }
 ]

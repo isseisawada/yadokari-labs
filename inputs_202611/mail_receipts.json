@@ -23,5 +23,17 @@
     "files": [
       "inputs_202611/web_receipts/mail_1a21643f1f1c3289_1.pdf"
     ]
+  },
+  "1a2118affdae414d": {
+    "subject": "Kiss&Fly 8ZEBN5Z3",
+    "files": [
+      "inputs_202611/web_receipts/kissandfly_8ZEBN5Z3_HND-KMJ_20261126.pdf"
+    ]
+  },
+  "1a2138292ed49fad": {
+    "subject": "Kiss&Fly IEDVXWEP",
+    "files": [
+      "inputs_202611/web_receipts/kissandfly_IEDVXWEP_KMJ-HND_20261129.pdf"
+    ]
   }
 }

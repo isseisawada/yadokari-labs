@@ -11,5 +11,29 @@
   "provisional_jpy": 1260,
   "status": "明細の円額待ち",
   "receipt_mail": "https://mail.google.com/mail/?authuser=sawada@yadokari.net#all/thread-f:1882411264699461220"
+ },
+ {
+  "date": "2026-11-25",
+  "service": "Kiss&Fly 航空券 8ZEBN5Z3（エストニアの代理店・円建て）",
+  "jpy": 21726,
+  "card": "不明（明細で確認）",
+  "entry_match": {
+   "vendor": "Kiss&Fly",
+   "amount": 21726
+  },
+  "provisional_jpy": 21726,
+  "status": "海外手数料の有無を明細で確認"
+ },
+ {
+  "date": "2026-11-25",
+  "service": "Kiss&Fly 航空券 IEDVXWEP（エストニアの代理店・円建て）",
+  "jpy": 21250,
+  "card": "不明（明細で確認）",
+  "entry_match": {
+   "vendor": "Kiss&Fly",
+   "amount": 21250
+  },
+  "provisional_jpy": 21250,
+  "status": "海外手数料の有無を明細で確認"
  }
 ]

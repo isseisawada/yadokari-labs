@@ -40,10 +40,11 @@
     "amount": 1000,
     "kind": "receipt",
     "account": "電車・バス",
-    "description": "出張：リムジンバス利用",
+    "description": "熊本出張（東京ビッグサイト → 羽田空港）",
     "ocr_description": "空港リムジンバス",
     "participants": [],
     "invoice_number": "T6010401050876",
-    "receipt_path": "inputs_202611/web_receipts/mail_1a21643f1f1c3289_1.pdf"
+    "receipt_path": "inputs_202611/web_receipts/mail_1a21643f1f1c3289_1.pdf",
+    "trip": "熊本出張"
   }
 ]

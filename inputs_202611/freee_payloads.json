@@ -44,7 +44,7 @@
      "transaction_date": "2026-11-26",
      "expense_application_lines": [
       {
-       "description": "出張：リムジンバス利用",
+       "description": "熊本出張（東京ビッグサイト → 羽田空港）",
        "amount": 1000,
        "expense_application_line_template_id": 289807
       }

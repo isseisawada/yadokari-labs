@@ -5,7 +5,7 @@
   "body": {
    "company_id": 845775,
    "title": "経費精算申請1/1",
-   "description": "2026年11月分 経費精算 7件 合計¥50,479。",
+   "description": "2026年11月分 経費精算 8件 合計¥51,379。",
    "purchase_lines": [
     {
      "transaction_date": "2026-11-02",
@@ -15,7 +15,8 @@
        "amount": 1085,
        "expense_application_line_template_id": 343706
       }
-     ]
+     ],
+     "receipt_id": 532411401
     },
     {
      "transaction_date": "2026-11-14",
@@ -71,6 +72,16 @@
       }
      ],
      "receipt_id": 532403363
+    },
+    {
+     "transaction_date": "2026-11-27",
+     "expense_application_lines": [
+      {
+       "description": "熊本出張：タクシー利用",
+       "amount": 900,
+       "expense_application_line_template_id": 300520
+      }
+     ]
     },
     {
      "transaction_date": "2026-11-29",

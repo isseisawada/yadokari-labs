@@ -41,5 +41,11 @@
     "files": [
       "inputs_202611/web_receipts/Render_Receipt-2112-4553.pdf"
     ]
+  },
+  "1a22ec5660a405fc": {
+    "subject": "経費（Uber）",
+    "files": [
+      "inputs_202611/web_receipts/Uber_receipt_70e18d3d.pdf"
+    ]
   }
 }

@@ -81,5 +81,16 @@
     "participants": [],
     "invoice_number": "",
     "receipt_path": "inputs_202611/web_receipts/Render_Receipt-2112-4553.pdf"
+  },
+  {
+    "date": "2026-11-27",
+    "vendor": "Uber（タクシー・熊本市内）",
+    "amount": 900,
+    "kind": "receipt",
+    "account": "タクシー",
+    "description": "",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/web_receipts/Uber_receipt_70e18d3d.pdf"
   }
 ]

@@ -72,6 +72,17 @@
     "receipt_path": "inputs_202611/web_receipts/kissandfly_8ZEBN5Z3_HND-KMJ_20261126.pdf"
   },
   {
+    "date": "2026-11-27",
+    "vendor": "Uber（タクシー・熊本市内）",
+    "amount": 900,
+    "kind": "receipt",
+    "account": "タクシー",
+    "description": "熊本出張：タクシー利用",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/web_receipts/Uber_receipt_70e18d3d.pdf"
+  },
+  {
     "date": "2026-11-29",
     "vendor": "Kiss&Fly（航空券・JAL JL628 熊本→羽田）",
     "amount": 21250,

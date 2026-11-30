@@ -35,5 +35,17 @@
   },
   "provisional_jpy": 21250,
   "status": "海外手数料の有無を明細で確認"
+ },
+ {
+  "date": "2026-11-02",
+  "service": "Render（10月分サーバー利用料）",
+  "usd": 7.0,
+  "card": "Visa 5426（個人）",
+  "entry_match": {
+   "vendor": "Render",
+   "date": "2026-11-02"
+  },
+  "provisional_jpy": 1085,
+  "status": "明細の円額待ち"
  }
 ]

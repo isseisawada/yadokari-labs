@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-11-02",
+    "vendor": "Render",
+    "amount": 1085,
+    "kind": "receipt",
+    "account": "通信費",
+    "description": "",
+    "ocr_description": "Render 2026年10月分利用料",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/web_receipts/Render_Receipt-2112-4553.pdf"
+  },
+  {
     "date": "2026-11-14",
     "vendor": "タイムズ逗子小坪第2（タイムズ24株式会社）",
     "amount": 330,

@@ -5,8 +5,18 @@
   "body": {
    "company_id": 845775,
    "title": "経費精算申請1/1",
-   "description": "2026年11月分 経費精算 11件 合計¥72,259。",
+   "description": "2026年11月分 経費精算 12件 合計¥73,259。",
    "purchase_lines": [
+    {
+     "transaction_date": "2026-11-01",
+     "expense_application_lines": [
+      {
+       "description": "株主たにじりまこと親睦のため\nnote 月刊谷尻誠 2026年11月分利用料",
+       "amount": 1000,
+       "expense_application_line_template_id": 304225
+      }
+     ]
+    },
     {
      "transaction_date": "2026-11-02",
      "expense_application_lines": [
@@ -26,7 +36,8 @@
        "amount": 2970,
        "expense_application_line_template_id": 300528
       }
-     ]
+     ],
+     "receipt_id": 532627753
     },
     {
      "transaction_date": "2026-11-06",
@@ -36,7 +47,8 @@
        "amount": 16510,
        "expense_application_line_template_id": 300520
       }
-     ]
+     ],
+     "receipt_id": 532628308
     },
     {
      "transaction_date": "2026-11-14",
@@ -68,7 +80,8 @@
        "amount": 1400,
        "expense_application_line_template_id": 304225
       }
-     ]
+     ],
+     "receipt_id": 532629073
     },
     {
      "transaction_date": "2026-11-20",

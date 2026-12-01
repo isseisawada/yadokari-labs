@@ -125,5 +125,16 @@
     "participants": [],
     "invoice_number": "T8011101043359",
     "receipt_path": "inputs_202611/web_receipts/Apple_NewsPicks_202611.pdf"
+  },
+  {
+    "date": "2026-11-01",
+    "vendor": "note株式会社",
+    "amount": 1000,
+    "kind": "receipt",
+    "account": "雑費",
+    "description": "note 月刊谷尻誠 2026年11月分利用料",
+    "participants": [],
+    "invoice_number": "T3011001071811",
+    "receipt_path": "inputs_202611/web_receipts/note_202611.pdf"
   }
 ]

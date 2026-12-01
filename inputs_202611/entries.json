@@ -24,6 +24,41 @@
   },
   {
     "date": "2026-11-06",
+    "kind": "suica",
+    "from": "逗子",
+    "to": "東京",
+    "amount": 1034
+  },
+  {
+    "date": "2026-11-06",
+    "kind": "suica",
+    "from": "東京",
+    "to": "赤坂見附",
+    "amount": 178
+  },
+  {
+    "date": "2026-11-06",
+    "kind": "suica",
+    "from": "赤坂見附",
+    "to": "東京",
+    "amount": 178
+  },
+  {
+    "date": "2026-11-06",
+    "kind": "suica",
+    "from": "東京",
+    "to": "横浜",
+    "amount": 528
+  },
+  {
+    "date": "2026-11-06",
+    "kind": "suica",
+    "from": "相鉄横浜",
+    "to": "星川",
+    "amount": 188
+  },
+  {
+    "date": "2026-11-06",
     "vendor": "テレキューブ（新丸ビル 02-10）",
     "amount": 2970,
     "kind": "receipt",
@@ -46,6 +81,34 @@
     "participants": [],
     "invoice_number": "T2011501015896",
     "receipt_path": "inputs_202611/web_receipts/GO領収書_20261106_2254.pdf"
+  },
+  {
+    "date": "2026-11-13",
+    "kind": "suica",
+    "from": "逗子葉山",
+    "to": "京急横浜",
+    "amount": 347
+  },
+  {
+    "date": "2026-11-13",
+    "kind": "suica",
+    "from": "相鉄横浜",
+    "to": "星川",
+    "amount": 188
+  },
+  {
+    "date": "2026-11-13",
+    "kind": "suica",
+    "from": "星川",
+    "to": "相鉄横浜",
+    "amount": 188
+  },
+  {
+    "date": "2026-11-14",
+    "kind": "suica",
+    "from": "横浜",
+    "to": "逗子",
+    "amount": 440
   },
   {
     "date": "2026-11-14",
@@ -82,6 +145,69 @@
     "receipt_path": "inputs_202611/web_receipts/Apple_NewsPicks_202611.pdf"
   },
   {
+    "date": "2026-11-17",
+    "kind": "suica",
+    "from": "逗子葉山",
+    "to": "京急横浜",
+    "amount": 347
+  },
+  {
+    "date": "2026-11-17",
+    "kind": "suica",
+    "from": "相鉄横浜",
+    "to": "星川",
+    "amount": 188
+  },
+  {
+    "date": "2026-11-17",
+    "kind": "suica",
+    "from": "星川",
+    "to": "相鉄横浜",
+    "amount": 188
+  },
+  {
+    "date": "2026-11-18",
+    "kind": "suica",
+    "from": "京急横浜",
+    "to": "逗子葉山",
+    "amount": 347
+  },
+  {
+    "date": "2026-11-20",
+    "kind": "suica",
+    "from": "逗子",
+    "to": "恵比寿",
+    "amount": 1034
+  },
+  {
+    "date": "2026-11-20",
+    "kind": "suica",
+    "from": "恵比寿",
+    "to": "横浜",
+    "amount": 440
+  },
+  {
+    "date": "2026-11-20",
+    "kind": "suica",
+    "from": "相鉄横浜",
+    "to": "星川",
+    "amount": 188
+  },
+  {
+    "date": "2026-11-20",
+    "kind": "suica",
+    "from": "星川",
+    "to": "相鉄横浜",
+    "amount": 188
+  },
+  {
+    "date": "2026-11-20",
+    "kind": "suica",
+    "from": "京急横浜",
+    "to": "逗子葉山",
+    "amount": 347
+  },
+  {
     "date": "2026-11-20",
     "vendor": "GitHub",
     "amount": 1260,
@@ -92,6 +218,20 @@
     "participants": [],
     "invoice_number": "",
     "receipt_path": "inputs_202611/web_receipts/github-isseisawada-receipt-2026-11-20.pdf"
+  },
+  {
+    "date": "2026-11-26",
+    "kind": "suica",
+    "from": "逗子",
+    "to": "新橋",
+    "amount": 902
+  },
+  {
+    "date": "2026-11-26",
+    "kind": "suica",
+    "from": "新橋",
+    "to": "東京ビッグサイト",
+    "amount": 388
   },
   {
     "date": "2026-11-26",
@@ -128,6 +268,13 @@
     "participants": [],
     "invoice_number": "",
     "receipt_path": "inputs_202611/web_receipts/Uber_receipt_70e18d3d.pdf"
+  },
+  {
+    "date": "2026-11-29",
+    "kind": "suica",
+    "from": "羽田空港第1・第2ターミナル",
+    "to": "逗子葉山",
+    "amount": 670
   },
   {
     "date": "2026-11-29",

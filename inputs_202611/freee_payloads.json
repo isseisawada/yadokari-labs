@@ -1,10 +1,237 @@
 [
  {
-  "title": "経費精算申請1/1",
+  "title": "経費精算申請1/2",
   "update_id": 19840067,
   "body": {
    "company_id": 845775,
-   "title": "経費精算申請1/1",
+   "title": "経費精算申請1/2",
+   "description": "2026年11月分 電車交通費（Suica）21件 合計¥8,496。Suica乗車一覧を申請行1の補足資料として添付。",
+   "purchase_lines": [
+    {
+     "transaction_date": "2026-11-06",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ（逗子 → 東京）",
+       "amount": 1034,
+       "expense_application_line_template_id": 289807
+      }
+     ],
+     "sub_receipt_ids": [
+      532638290
+     ]
+    },
+    {
+     "transaction_date": "2026-11-06",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ（東京 → 赤坂見附）",
+       "amount": 178,
+       "expense_application_line_template_id": 289807
+      }
+     ]
+    },
+    {
+     "transaction_date": "2026-11-06",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ（赤坂見附 → 東京）",
+       "amount": 178,
+       "expense_application_line_template_id": 289807
+      }
+     ]
+    },
+    {
+     "transaction_date": "2026-11-06",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ（東京 → 横浜）",
+       "amount": 528,
+       "expense_application_line_template_id": 289807
+      }
+     ]
+    },
+    {
+     "transaction_date": "2026-11-06",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ（相鉄横浜 → 星川）",
+       "amount": 188,
+       "expense_application_line_template_id": 289807
+      }
+     ]
+    },
+    {
+     "transaction_date": "2026-11-13",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ（逗子葉山 → 京急横浜）",
+       "amount": 347,
+       "expense_application_line_template_id": 289807
+      }
+     ]
+    },
+    {
+     "transaction_date": "2026-11-13",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ（相鉄横浜 → 星川）",
+       "amount": 188,
+       "expense_application_line_template_id": 289807
+      }
+     ]
+    },
+    {
+     "transaction_date": "2026-11-13",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ（星川 → 相鉄横浜）",
+       "amount": 188,
+       "expense_application_line_template_id": 289807
+      }
+     ]
+    },
+    {
+     "transaction_date": "2026-11-14",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ（横浜 → 逗子）",
+       "amount": 440,
+       "expense_application_line_template_id": 289807
+      }
+     ]
+    },
+    {
+     "transaction_date": "2026-11-17",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ（逗子葉山 → 京急横浜）",
+       "amount": 347,
+       "expense_application_line_template_id": 289807
+      }
+     ]
+    },
+    {
+     "transaction_date": "2026-11-17",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ（相鉄横浜 → 星川）",
+       "amount": 188,
+       "expense_application_line_template_id": 289807
+      }
+     ]
+    },
+    {
+     "transaction_date": "2026-11-17",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ（星川 → 相鉄横浜）",
+       "amount": 188,
+       "expense_application_line_template_id": 289807
+      }
+     ]
+    },
+    {
+     "transaction_date": "2026-11-18",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ（京急横浜 → 逗子葉山）",
+       "amount": 347,
+       "expense_application_line_template_id": 289807
+      }
+     ]
+    },
+    {
+     "transaction_date": "2026-11-20",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ（逗子 → 恵比寿）",
+       "amount": 1034,
+       "expense_application_line_template_id": 289807
+      }
+     ]
+    },
+    {
+     "transaction_date": "2026-11-20",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ（恵比寿 → 横浜）",
+       "amount": 440,
+       "expense_application_line_template_id": 289807
+      }
+     ]
+    },
+    {
+     "transaction_date": "2026-11-20",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ（相鉄横浜 → 星川）",
+       "amount": 188,
+       "expense_application_line_template_id": 289807
+      }
+     ]
+    },
+    {
+     "transaction_date": "2026-11-20",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ（星川 → 相鉄横浜）",
+       "amount": 188,
+       "expense_application_line_template_id": 289807
+      }
+     ]
+    },
+    {
+     "transaction_date": "2026-11-20",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ（京急横浜 → 逗子葉山）",
+       "amount": 347,
+       "expense_application_line_template_id": 289807
+      }
+     ]
+    },
+    {
+     "transaction_date": "2026-11-26",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ（逗子 → 新橋）",
+       "amount": 902,
+       "expense_application_line_template_id": 289807
+      }
+     ]
+    },
+    {
+     "transaction_date": "2026-11-26",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ（新橋 → 東京ビッグサイト）",
+       "amount": 388,
+       "expense_application_line_template_id": 289807
+      }
+     ]
+    },
+    {
+     "transaction_date": "2026-11-29",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ（羽田空港第1・第2ターミナル → 逗子葉山）",
+       "amount": 670,
+       "expense_application_line_template_id": 289807
+      }
+     ]
+    }
+   ],
+   "approval_flow_route_id": 1469199,
+   "draft": true,
+   "issue_date": "2026-12-01"
+  }
+ },
+ {
+  "title": "経費精算申請2/2",
+  "update_id": 19840068,
+  "body": {
+   "company_id": 845775,
+   "title": "経費精算申請2/2",
    "description": "2026年11月分 経費精算 12件 合計¥73,259。",
    "purchase_lines": [
     {
@@ -15,7 +242,8 @@
        "amount": 1000,
        "expense_application_line_template_id": 304225
       }
-     ]
+     ],
+     "receipt_id": 532631824
     },
     {
      "transaction_date": "2026-11-02",

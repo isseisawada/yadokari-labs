@@ -1,0 +1,149 @@
+[
+  {
+    "date": "2026-11-06",
+    "kind": "suica",
+    "from": "逗子",
+    "to": "東京",
+    "amount": 1034
+  },
+  {
+    "date": "2026-11-06",
+    "kind": "suica",
+    "from": "東京",
+    "to": "赤坂見附",
+    "amount": 178
+  },
+  {
+    "date": "2026-11-06",
+    "kind": "suica",
+    "from": "赤坂見附",
+    "to": "東京",
+    "amount": 178
+  },
+  {
+    "date": "2026-11-06",
+    "kind": "suica",
+    "from": "東京",
+    "to": "横浜",
+    "amount": 528
+  },
+  {
+    "date": "2026-11-06",
+    "kind": "suica",
+    "from": "相鉄横浜",
+    "to": "星川",
+    "amount": 188
+  },
+  {
+    "date": "2026-11-13",
+    "kind": "suica",
+    "from": "逗子葉山",
+    "to": "京急横浜",
+    "amount": 347
+  },
+  {
+    "date": "2026-11-13",
+    "kind": "suica",
+    "from": "相鉄横浜",
+    "to": "星川",
+    "amount": 188
+  },
+  {
+    "date": "2026-11-13",
+    "kind": "suica",
+    "from": "星川",
+    "to": "相鉄横浜",
+    "amount": 188
+  },
+  {
+    "date": "2026-11-14",
+    "kind": "suica",
+    "from": "横浜",
+    "to": "逗子",
+    "amount": 440
+  },
+  {
+    "date": "2026-11-17",
+    "kind": "suica",
+    "from": "逗子葉山",
+    "to": "京急横浜",
+    "amount": 347
+  },
+  {
+    "date": "2026-11-17",
+    "kind": "suica",
+    "from": "相鉄横浜",
+    "to": "星川",
+    "amount": 188
+  },
+  {
+    "date": "2026-11-17",
+    "kind": "suica",
+    "from": "星川",
+    "to": "相鉄横浜",
+    "amount": 188
+  },
+  {
+    "date": "2026-11-18",
+    "kind": "suica",
+    "from": "京急横浜",
+    "to": "逗子葉山",
+    "amount": 347
+  },
+  {
+    "date": "2026-11-20",
+    "kind": "suica",
+    "from": "逗子",
+    "to": "恵比寿",
+    "amount": 1034
+  },
+  {
+    "date": "2026-11-20",
+    "kind": "suica",
+    "from": "恵比寿",
+    "to": "横浜",
+    "amount": 440
+  },
+  {
+    "date": "2026-11-20",
+    "kind": "suica",
+    "from": "相鉄横浜",
+    "to": "星川",
+    "amount": 188
+  },
+  {
+    "date": "2026-11-20",
+    "kind": "suica",
+    "from": "星川",
+    "to": "相鉄横浜",
+    "amount": 188
+  },
+  {
+    "date": "2026-11-20",
+    "kind": "suica",
+    "from": "京急横浜",
+    "to": "逗子葉山",
+    "amount": 347
+  },
+  {
+    "date": "2026-11-26",
+    "kind": "suica",
+    "from": "逗子",
+    "to": "新橋",
+    "amount": 902
+  },
+  {
+    "date": "2026-11-26",
+    "kind": "suica",
+    "from": "新橋",
+    "to": "東京ビッグサイト",
+    "amount": 388
+  },
+  {
+    "date": "2026-11-29",
+    "kind": "suica",
+    "from": "羽田空港第1・第2ターミナル",
+    "to": "逗子葉山",
+    "amount": 670
+  }
+]

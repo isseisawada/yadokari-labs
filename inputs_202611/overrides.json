@@ -32,5 +32,25 @@
       "description": "熊本出張：タクシー利用"
     },
     "_source": "熊本出張中（11/26〜29）の熊本市内の乗車"
+  },
+  {
+    "match": {
+      "receipt_path": "Apple_NewsPicks"
+    },
+    "set": {
+      "description": "知識獲得のため　NewsPicks 2026年11月分利用料"
+    }
+  },
+  {
+    "match": {
+      "receipt_path": "telecube_20261106"
+    },
+    "set": {
+      "participants": [
+        "きたもとなおひろ"
+      ],
+      "external": false
+    },
+    "_source": "カレンダー 11/6 15:30-16:00 ソーシングMTG（kitamoto）。14:00 の取材前ヒアリングは watanabe（名簿に同姓3人で特定できず、入れていない）"
   }
 ]

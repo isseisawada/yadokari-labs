@@ -574,6 +574,8 @@ Suica 24行・金額・日付・科目はほぼ無修正。直されたのは**�
 - ✅ **Apple の「更新の領収書メール」を ON にした（2026-11-13 澤田さん）** → サブスク更新ごとに領収書メールが sawada@ に届くので Aルートで取り込める（Bルートの購入履歴PDFは不要に）
   - 有効なサブスク: **NewsPicks プレミアム ¥1,400（毎月14日更新）** → 雑費「知識獲得のため　NewsPicks YYYY年M月分利用料」
   - **ChatGPT Plus（Apple）は 2026-11-08 で終了**（停止）。11月分以降は Apple の ChatGPT 請求なし
+- **Apple の領収書メールは Apple Account のアドレス isseisawada@gmail.com（個人 Gmail）に届く**（2026-12-01 判明。sawada@ には来ない）。PDF は付かない → 転送メール（件名「経費」）の本文を Claude が PDF にして `Apple_NewsPicks_YYYYMM.pdf` で保存する。NewsPicks の請求日は毎月14日、Visa 5426
+- **Mac/iMac の Claude（リポジトリにつないでいない会話）は push できないことがある**（2026-12-01）。そのときは取った PDF を件名「経費」で sawada@ にメールしてもらえばクラウドで拾える
 - 💡 紙の写真を **件名「経費」で自分宛にメール**してもらえば、クラウドで読める（Dropbox は読めない）
 
 ### 改善の候補（優先順）

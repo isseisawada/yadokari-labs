@@ -12,6 +12,31 @@
     "receipt_path": "inputs_202611/web_receipts/Render_Receipt-2112-4553.pdf"
   },
   {
+    "date": "2026-11-06",
+    "vendor": "テレキューブ（新丸ビル 02-10）",
+    "amount": 2970,
+    "kind": "receipt",
+    "account": "会議費",
+    "description": "",
+    "participants": [
+      "きたもとなおひろ"
+    ],
+    "invoice_number": "T1010401146869",
+    "receipt_path": "inputs_202611/web_receipts/telecube_20261106.pdf",
+    "external": false
+  },
+  {
+    "date": "2026-11-06",
+    "vendor": "GO株式会社",
+    "amount": 16510,
+    "kind": "receipt",
+    "account": "タクシー",
+    "description": "",
+    "participants": [],
+    "invoice_number": "T2011501015896",
+    "receipt_path": "inputs_202611/web_receipts/GO領収書_20261106_2254.pdf"
+  },
+  {
     "date": "2026-11-14",
     "vendor": "タイムズ逗子小坪第2（タイムズ24株式会社）",
     "amount": 330,
@@ -33,6 +58,17 @@
     "participants": [],
     "invoice_number": "T9810508010871",
     "receipt_path": "inputs_202611/receipts/mail_1a1d964650528a69_1.jpg"
+  },
+  {
+    "date": "2026-11-14",
+    "vendor": "Apple（NewsPicks）",
+    "amount": 1400,
+    "kind": "receipt",
+    "account": "雑費",
+    "description": "知識獲得のため　NewsPicks 2026年11月分利用料",
+    "participants": [],
+    "invoice_number": "T8011101043359",
+    "receipt_path": "inputs_202611/web_receipts/Apple_NewsPicks_202611.pdf"
   },
   {
     "date": "2026-11-20",

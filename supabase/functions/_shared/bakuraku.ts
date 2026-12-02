@@ -26,11 +26,12 @@ export async function createApplication(kind: AppKind, title: string, fields: Re
     const amount = Number(fields["見積金額_税抜"] ?? fields["請求内容の確認_請求額_税抜"]);
     // shortcut: フォーム独自の項目名がわからないので、中身は「内容」にまとめて入れる。フォームの項目名がわかったら formFieldValues に分ける
     const description = Object.entries(fields).map(([k, v]) => `${k}：${typeof v === "object" ? JSON.stringify(v) : v}`).join("\n");
-    const r = await bk<{ id: string }>("POST", "/requests", {
+    const r = await bk<{ requestId: string }>("POST", "/requests", {
       title: title.slice(0, 255), status: "DRAFT", formId,
       defaultFieldValue: { description, ...(Number.isFinite(amount) ? { paymentAmount: Math.round(amount) } : {}) },
     });
-    return { id: r.id, url: null };
+    if (!r.requestId) throw new Error(`バクラクが申請の番号を返しませんでした：${JSON.stringify(r)}`);
+    return { id: r.requestId, url: null };
   }
   const { data, error } = await db().from("integration_mocks")
     .insert({ kind: `bakuraku_${kind}`, status: "pending", payload: { title, fields } }).select("id").single();

@@ -138,6 +138,17 @@
     "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1431.jpg"
   },
   {
+    "date": "2026-11-11",
+    "vendor": "星川1丁目パーキング",
+    "amount": 1500,
+    "kind": "receipt",
+    "account": "駐車場",
+    "description": "",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1422.jpg"
+  },
+  {
     "date": "2026-11-13",
     "kind": "suica",
     "from": "逗子葉山",
@@ -200,6 +211,17 @@
     "receipt_path": "inputs_202611/web_receipts/Apple_NewsPicks_202611.pdf"
   },
   {
+    "date": "2026-11-15",
+    "vendor": "軽井沢千ヶ滝SS（株式会社松屋）ガソリン",
+    "amount": 5100,
+    "kind": "receipt",
+    "account": "ガソリン",
+    "description": "",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1419.jpg"
+  },
+  {
     "date": "2026-11-17",
     "kind": "suica",
     "from": "逗子葉山",
@@ -226,6 +248,17 @@
     "from": "京急横浜",
     "to": "逗子葉山",
     "amount": 347
+  },
+  {
+    "date": "2026-11-18",
+    "vendor": "シンコウパーク逗子駅前",
+    "amount": 200,
+    "kind": "receipt",
+    "account": "駐車場",
+    "description": "",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1420.jpg"
   },
   {
     "date": "2026-11-20",
@@ -286,6 +319,34 @@
     "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1434.jpg"
   },
   {
+    "date": "2026-11-21",
+    "vendor": "マイパーキング逗子駅前",
+    "amount": 200,
+    "kind": "receipt",
+    "account": "駐車場",
+    "description": "",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1418.jpg"
+  },
+  {
+    "date": "2026-11-22",
+    "vendor": "焼肉 八煌苑",
+    "amount": 16750,
+    "kind": "receipt",
+    "account": "接待交際費",
+    "description": "",
+    "participants": [
+      "うえだようすけ",
+      "みつぼしあずみ"
+    ],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1411.jpg",
+    "external": true,
+    "guessed": true,
+    "guess_basis": "同じ店の実績1件（直近 2026-10-03・焼肉 八煌苑）"
+  },
+  {
     "date": "2026-11-23",
     "vendor": "ENEOS エス・ビー石油 逗子SS",
     "amount": 6011,
@@ -306,6 +367,33 @@
     "participants": [],
     "invoice_number": "",
     "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1424.jpg"
+  },
+  {
+    "date": "2026-11-25",
+    "vendor": "横須賀モアーズシティ駐車場（スマートパーク）",
+    "amount": 500,
+    "kind": "receipt",
+    "account": "駐車場",
+    "description": "",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1421.jpg"
+  },
+  {
+    "date": "2026-11-25",
+    "vendor": "串家物語 横須賀モアーズシティ店",
+    "amount": 8190,
+    "kind": "receipt",
+    "account": "接待交際費",
+    "description": "",
+    "participants": [
+      "きたもとなおひろ"
+    ],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1412.jpg",
+    "external": false,
+    "guessed": true,
+    "guess_basis": "初めての店。直近の接待でよく同席した人を 1 名（金額から人数を推定）"
   },
   {
     "date": "2026-11-26",
@@ -359,6 +447,22 @@
     "trip": "熊本出張"
   },
   {
+    "date": "2026-11-26",
+    "vendor": "居酒屋 山ちゃん（熊本）",
+    "amount": 28000,
+    "kind": "receipt",
+    "account": "接待交際費",
+    "description": "",
+    "participants": [
+      "うえだようすけ"
+    ],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1414.jpg",
+    "trip": "熊本出張",
+    "external": true,
+    "guessed": true
+  },
+  {
     "date": "2026-11-27",
     "vendor": "Uber（タクシー・熊本市内）",
     "amount": 900,
@@ -380,6 +484,36 @@
     "invoice_number": "",
     "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1430.jpg",
     "trip": "熊本出張"
+  },
+  {
+    "date": "2026-11-27",
+    "vendor": "居酒屋 山ちゃん（熊本）",
+    "amount": 18000,
+    "kind": "receipt",
+    "account": "接待交際費",
+    "description": "",
+    "participants": [
+      "たなかしんぺい"
+    ],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1415.jpg",
+    "trip": "熊本出張",
+    "external": true
+  },
+  {
+    "date": "2026-11-27",
+    "vendor": "瑠璃庵 Ruri-AN（熊本）",
+    "amount": 34210,
+    "kind": "receipt",
+    "account": "接待交際費",
+    "description": "",
+    "participants": [
+      "たなかしんぺい"
+    ],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1413.jpg",
+    "trip": "熊本出張",
+    "external": true
   },
   {
     "date": "2026-11-28",
@@ -459,5 +593,67 @@
     "invoice_number": "",
     "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1425.jpg",
     "trip": "熊本出張"
+  },
+  {
+    "date": "2026-11-29",
+    "vendor": "ASORA 阿蘇くまもと空港",
+    "amount": 3626,
+    "kind": "receipt",
+    "account": "手土産",
+    "description": "",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1410.jpg",
+    "trip": "熊本出張",
+    "amount_split": [
+      3186,
+      440
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "vendor": "ASORA 阿蘇くまもと空港",
+    "amount": 1199,
+    "kind": "receipt",
+    "account": "手土産",
+    "description": "",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1409.jpg",
+    "trip": "熊本出張"
+  },
+  {
+    "date": "2026-11-29",
+    "vendor": "これっと九州沖縄 熊本空港",
+    "amount": 1080,
+    "kind": "receipt",
+    "account": "手土産",
+    "description": "",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1408.jpg",
+    "trip": "熊本出張"
+  },
+  {
+    "date": "2026-11-30",
+    "vendor": "タイムズ星天qlay第2 駐車場",
+    "amount": 1600,
+    "kind": "receipt",
+    "account": "駐車場",
+    "description": "",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1417.jpg"
+  },
+  {
+    "date": "2026-11-30",
+    "vendor": "シンコウパーク逗子駅前",
+    "amount": 200,
+    "kind": "receipt",
+    "account": "駐車場",
+    "description": "",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1416.jpg"
   }
 ]

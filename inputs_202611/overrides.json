@@ -52,5 +52,54 @@
       "external": false
     },
     "_source": "カレンダー 11/6 15:30-16:00 ソーシングMTG（kitamoto）。14:00 の取材前ヒアリングは watanabe（名簿に同姓3人で特定できず、入れていない）"
+  },
+  {
+    "match": {
+      "receipt_path": "chat_20261202_IMG_1414"
+    },
+    "set": {
+      "participants": [
+        "うえだようすけ"
+      ],
+      "external": true,
+      "guessed": true
+    },
+    "_source": "カレンダー 11/26 19:00「ウエダ不動産事ム所」（上田洋平さん。実績に同名あり）。他の同席者は不明"
+  },
+  {
+    "match": {
+      "receipt_path": "chat_20261202_IMG_1415"
+    },
+    "set": {
+      "participants": [
+        "たなかしんぺい"
+      ],
+      "external": true
+    },
+    "_source": "カレンダー 11/27 19:00「モビテクト田中さん」（Mobitect 代表 田中晋平、Gmail 署名）。読みは推定"
+  },
+  {
+    "match": {
+      "receipt_path": "chat_20261202_IMG_1413"
+    },
+    "set": {
+      "participants": [
+        "たなかしんぺい"
+      ],
+      "external": true
+    },
+    "_source": "同じ 11/27 夜の2軒目（22:39、おまかせ×2＝2人）。カレンダー「モビテクト田中さん」。2人なら一人¥17,105 だが people は澤田さん確認まで指定しない"
+  },
+  {
+    "match": {
+      "receipt_path": "chat_20261202_IMG_1410"
+    },
+    "set": {
+      "amount_split": [
+        3186,
+        440
+      ]
+    },
+    "_source": "8%（¥3,186）と10%（¥440）が混在"
   }
 ]

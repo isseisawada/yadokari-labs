@@ -58,6 +58,10 @@
     if (!sections.length) throw new Error('モデルを選択してください');
     var q = buildQuoteData(sections);
     applyCostOverridesToQuote(q);
+    // バクラクに担当者の代理申請で下書きを作るため、担当者のメールを添える（担当者名からメールを引く。引けなければログインした人）
+    var map = (typeof STAFF_EMAIL !== 'undefined') ? STAFF_EMAIL : {};
+    var mail = Object.keys(map).find(function (m) { return map[m] === state.staffName; });
+    q.staffEmail = mail || ((typeof ME_EMAIL !== 'undefined') ? ME_EMAIL : '');
     return q;
   }
 

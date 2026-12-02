@@ -40,7 +40,7 @@ export async function startOrder(link: Link) {
     案件番号: no, 見積ID: q.id, 取引先: q.customerName ?? "", 担当: q.staffName ?? "",
     見積金額_税抜: Math.round(q.totalPre), 実行予算_予定原価: Math.round(q.totalCost), 予定粗利率: Math.round(q.marginPct * 10) / 10,
     支払条件: link.payment_terms, HubSpot: dealUrl(link.hubspot_deal_id),
-  });
+  }, q.staffEmail);
   const { error } = await db().from("deal_flows").upsert({
     hubspot_deal_id: link.hubspot_deal_id, ns: link.ns, quote_id: q.id, status: "order_pending", project_no: no,
     order_app_id: app.id, delivery_app_id: null, last_error: null, updated_at: new Date().toISOString(),
@@ -92,7 +92,7 @@ async function advance(f: Flow, step: ReturnType<typeof nextStep>) {
     const del = await createApplication("delivery", `納品完了報告：${q.customerName || ""}｜${f.project_no}`, {
       案件番号: f.project_no, 請求内容の確認_請求額_税抜: sumLines(fl), 宛先: q.customerName ?? "",
       値引き: Math.round(q.discount ?? 0), 着手金_税抜: sumLines(dl), 検収書: "（添付してください）",
-    });
+    }, q.staffEmail);
     await save(f.hubspot_deal_id, { status: "delivery_pending", freee_segment_tag_id: tag, deposit_invoice_id: depositId, delivery_app_id: del.id, last_error: null });
     await moveStage(f.hubspot_deal_id, "確定");
     await notify(`受注稟議が承認されました（${f.project_no}）。` +

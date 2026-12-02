@@ -11,6 +11,7 @@ export type Quote = {
   id: string;
   customerName?: string;
   staffName?: string;
+  staffEmail?: string; // バクラクの代理申請に使う担当者のメール
   area?: string;
   sections: { title: string; lines: QuoteLine[] }[];
   discount?: number;

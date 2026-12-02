@@ -19,7 +19,7 @@ async function bk<T>(method: string, path: string, body?: unknown): Promise<T> {
 }
 
 /** 受注稟議・納品完了報告を「下書き」で作る（担当者が契約書などを添付して出す） */
-export async function createApplication(kind: AppKind, title: string, fields: Record<string, unknown>): Promise<{ id: string; url: string | null }> {
+export async function createApplication(kind: AppKind, title: string, fields: Record<string, unknown>, requestEmail?: string): Promise<{ id: string; url: string | null }> {
   if (!bakurakuMock()) {
     const formId = Deno.env.get(kind === "order" ? "BAKURAKU_FORM_ORDER" : "BAKURAKU_FORM_DELIVERY");
     if (!formId) throw new Error(`バクラクのフォームID（${kind === "order" ? "BAKURAKU_FORM_ORDER" : "BAKURAKU_FORM_DELIVERY"}）が入っていません`);
@@ -28,6 +28,8 @@ export async function createApplication(kind: AppKind, title: string, fields: Re
     const description = Object.entries(fields).map(([k, v]) => `${k}：${typeof v === "object" ? JSON.stringify(v) : v}`).join("\n");
     const r = await bk<{ requestId: string }>("POST", "/requests", {
       title: title.slice(0, 255), status: "DRAFT", formId,
+      // 担当者のメールがあれば、その人の代理申請として作る（無ければ鍵の持ち主の申請になる）
+      ...(requestEmail ? { requestUser: { email: requestEmail } } : {}),
       defaultFieldValue: { description, ...(Number.isFinite(amount) ? { paymentAmount: Math.round(amount) } : {}) },
     });
     if (!r.requestId) throw new Error(`バクラクが申請の番号を返しませんでした：${JSON.stringify(r)}`);

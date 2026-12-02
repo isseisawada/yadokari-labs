@@ -232,7 +232,7 @@
   "body": {
    "company_id": 845775,
    "title": "経費精算申請2/3",
-   "description": "2026年11月分 経費精算 30件 合計¥175,275。",
+   "description": "2026年11月分 経費精算 30件 合計¥104,771。",
    "purchase_lines": [
     {
      "transaction_date": "2026-11-01",
@@ -266,6 +266,16 @@
       }
      ],
      "receipt_id": 533208199
+    },
+    {
+     "transaction_date": "2026-11-03",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ　うえすぎせいた",
+       "amount": 2501,
+       "expense_application_line_template_id": 300528
+      }
+     ]
     },
     {
      "transaction_date": "2026-11-06",
@@ -345,6 +355,16 @@
      "receipt_id": 533210944
     },
     {
+     "transaction_date": "2026-11-13",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ　わたなべりさ",
+       "amount": 300,
+       "expense_application_line_template_id": 300528
+      }
+     ]
+    },
+    {
      "transaction_date": "2026-11-14",
      "expense_application_lines": [
       {
@@ -389,6 +409,21 @@
      "receipt_id": 533210948
     },
     {
+     "transaction_date": "2026-11-15",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ　うえすぎせいた",
+       "amount": 1550,
+       "expense_application_line_template_id": 300528
+      },
+      {
+       "description": "打ち合わせ　うえすぎせいた",
+       "amount": 5,
+       "expense_application_line_template_id": 300528
+      }
+     ]
+    },
+    {
      "transaction_date": "2026-11-18",
      "expense_application_lines": [
       {
@@ -431,6 +466,16 @@
       }
      ],
      "receipt_id": 533210939
+    },
+    {
+     "transaction_date": "2026-11-21",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ　うえすぎせいた",
+       "amount": 980,
+       "expense_application_line_template_id": 300528
+      }
+     ]
     },
     {
      "transaction_date": "2026-11-22",
@@ -488,6 +533,16 @@
      "receipt_id": 533210707
     },
     {
+     "transaction_date": "2026-11-25",
+     "expense_application_lines": [
+      {
+       "description": "消耗品",
+       "amount": 660,
+       "expense_application_line_template_id": 300535
+      }
+     ]
+    },
+    {
      "transaction_date": "2026-11-26",
      "expense_application_lines": [
       {
@@ -508,7 +563,21 @@
       }
      ],
      "receipt_id": 532403363
-    },
+    }
+   ],
+   "approval_flow_route_id": 1469199,
+   "draft": true,
+   "issue_date": "2026-12-02"
+  }
+ },
+ {
+  "title": "経費精算申請3/3",
+  "update_id": 20131188,
+  "body": {
+   "company_id": 845775,
+   "title": "経費精算申請3/3",
+   "description": "2026年11月分 経費精算 21件 合計¥153,143。",
+   "purchase_lines": [
     {
      "transaction_date": "2026-11-26",
      "expense_application_lines": [
@@ -530,6 +599,21 @@
       }
      ],
      "receipt_id": 533210805
+    },
+    {
+     "transaction_date": "2026-11-26",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ　ごうゆり",
+       "amount": 993,
+       "expense_application_line_template_id": 300528
+      },
+      {
+       "description": "打ち合わせ　ごうゆり",
+       "amount": 3,
+       "expense_application_line_template_id": 300528
+      }
+     ]
     },
     {
      "transaction_date": "2026-11-27",
@@ -563,21 +647,7 @@
       }
      ],
      "receipt_id": 533210792
-    }
-   ],
-   "approval_flow_route_id": 1469199,
-   "draft": true,
-   "issue_date": "2026-12-02"
-  }
- },
- {
-  "title": "経費精算申請3/3",
-  "update_id": null,
-  "body": {
-   "company_id": 845775,
-   "title": "経費精算申請3/3",
-   "description": "2026年11月分 経費精算 12件 合計¥68,627。",
-   "purchase_lines": [
+    },
     {
      "transaction_date": "2026-11-27",
      "expense_application_lines": [
@@ -621,6 +691,26 @@
       }
      ],
      "receipt_id": 533208577
+    },
+    {
+     "transaction_date": "2026-11-28",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ　うえだようすけ",
+       "amount": 3780,
+       "expense_application_line_template_id": 300529
+      }
+     ]
+    },
+    {
+     "transaction_date": "2026-11-28",
+     "expense_application_lines": [
+      {
+       "description": "親睦のため",
+       "amount": 2200,
+       "expense_application_line_template_id": 300532
+      }
+     ]
     },
     {
      "transaction_date": "2026-11-29",
@@ -714,10 +804,21 @@
       }
      ],
      "receipt_id": 533210794
+    },
+    {
+     "transaction_date": "2026-11-30",
+     "expense_application_lines": [
+      {
+       "description": "打ち合わせ　わたなべりさ",
+       "amount": 1040,
+       "expense_application_line_template_id": 300528
+      }
+     ]
     }
    ],
    "approval_flow_route_id": 1469199,
-   "draft": true
+   "draft": true,
+   "issue_date": "2026-12-02"
   }
  }
 ]

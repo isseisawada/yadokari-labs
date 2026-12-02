@@ -479,5 +479,107 @@
   "invoice_number": "",
   "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1408.jpg",
   "trip": "熊本出張"
+ },
+ {
+  "date": "2026-11-25",
+  "vendor": "横須賀ロフト",
+  "amount": 660,
+  "kind": "receipt",
+  "account": "消耗品",
+  "description": "",
+  "participants": [],
+  "invoice_number": "",
+  "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1407.jpg"
+ },
+ {
+  "date": "2026-11-28",
+  "vendor": "いっぷくラーメン（熊本）",
+  "amount": 3780,
+  "kind": "receipt",
+  "account": "会議費",
+  "description": "",
+  "participants": [],
+  "invoice_number": "",
+  "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1406.jpg",
+  "trip": "熊本出張"
+ },
+ {
+  "date": "2026-11-28",
+  "vendor": "CONCEPT STORE A.（熊本）",
+  "amount": 2200,
+  "kind": "receipt",
+  "account": "手土産",
+  "description": "",
+  "participants": [],
+  "invoice_number": "",
+  "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1404.jpg",
+  "trip": "熊本出張"
+ },
+ {
+  "date": "2026-11-26",
+  "vendor": "ANA FESTA（羽田空港）",
+  "amount": 996,
+  "kind": "receipt",
+  "account": "会議費",
+  "description": "",
+  "participants": [],
+  "invoice_number": "",
+  "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1403.jpg",
+  "trip": "熊本出張"
+ },
+ {
+  "date": "2026-11-15",
+  "vendor": "関越道 上里SA（下り）",
+  "amount": 1555,
+  "kind": "receipt",
+  "account": "会議費",
+  "description": "",
+  "participants": [],
+  "invoice_number": "",
+  "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1402.jpg"
+ },
+ {
+  "date": "2026-11-03",
+  "vendor": "CoCo壱番屋 京急金沢八景駅前店",
+  "amount": 2501,
+  "kind": "receipt",
+  "account": "会議費",
+  "description": "",
+  "participants": [],
+  "invoice_number": "",
+  "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1401.jpg"
+ },
+ {
+  "date": "2026-11-21",
+  "vendor": "Govinda curry bar",
+  "amount": 980,
+  "kind": "receipt",
+  "account": "会議費",
+  "description": "",
+  "participants": [],
+  "invoice_number": "",
+  "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1400.jpg"
+ },
+ {
+  "date": "2026-11-13",
+  "vendor": "ドトールコーヒーショップ 相鉄星川店",
+  "amount": 300,
+  "kind": "receipt",
+  "account": "会議費",
+  "description": "",
+  "participants": [],
+  "invoice_number": "",
+  "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1399.jpg"
+ },
+ {
+  "date": "2026-11-30",
+  "vendor": "ドトールコーヒーショップ 相鉄星川店",
+  "amount": 1040,
+  "kind": "receipt",
+  "account": "会議費",
+  "description": "",
+  "participants": [],
+  "invoice_number": "",
+  "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1398.jpg"
  }
 ]

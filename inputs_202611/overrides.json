@@ -101,5 +101,41 @@
       ]
     },
     "_source": "8%（¥3,186）と10%（¥440）が混在"
+  },
+  {
+    "match": {
+      "receipt_path": "chat_20261202_IMG_1406"
+    },
+    "set": {
+      "participants": [
+        "うえだようすけ"
+      ],
+      "external": true
+    },
+    "_source": "カレンダー 11/28 11:00「上田洋平さん」"
+  },
+  {
+    "match": {
+      "receipt_path": "chat_20261202_IMG_1403"
+    },
+    "set": {
+      "amount_split": [
+        993,
+        3
+      ]
+    },
+    "_source": "8% ¥993 / 10% ¥3（袋）"
+  },
+  {
+    "match": {
+      "receipt_path": "chat_20261202_IMG_1402"
+    },
+    "set": {
+      "amount_split": [
+        1550,
+        5
+      ]
+    },
+    "_source": "8% ¥1,550 / 10% ¥5（袋）"
   }
 ]

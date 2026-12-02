@@ -36,7 +36,7 @@ async function save(dealId: string, patch: Partial<Flow>) {
 export async function startOrder(link: Link) {
   const q = link.quote;
   const no = projectNo(link.hubspot_deal_id);
-  const app = await createApplication("order", `受注稟議：${q.customerName || "（顧客名なし）"}｜${no}`, {
+  const app = await createApplication("order", `${link.ns === "test" ? "【連携テスト】" : ""}受注稟議：${q.customerName || "（顧客名なし）"}｜${no}`, {
     案件番号: no, 見積ID: q.id, 取引先: q.customerName ?? "", 担当: q.staffName ?? "",
     見積金額_税抜: Math.round(q.totalPre), 実行予算_予定原価: Math.round(q.totalCost), 予定粗利率: Math.round(q.marginPct * 10) / 10,
     支払条件: link.payment_terms, HubSpot: dealUrl(link.hubspot_deal_id),
@@ -89,7 +89,7 @@ async function advance(f: Flow, step: ReturnType<typeof nextStep>) {
       depositId = (await createInvoice({ partnerId: partner, subject: `着手金のご請求｜${f.project_no}`, lines: dl, segmentTagId: tag, memo: `HubSpot ${dealUrl(f.hubspot_deal_id)}` })).id;
     }
     const fl = finalLines(q, t);
-    const del = await createApplication("delivery", `納品完了報告：${q.customerName || ""}｜${f.project_no}`, {
+    const del = await createApplication("delivery", `${link.ns === "test" ? "【連携テスト】" : ""}納品完了報告：${q.customerName || ""}｜${f.project_no}`, {
       案件番号: f.project_no, 請求内容の確認_請求額_税抜: sumLines(fl), 宛先: q.customerName ?? "",
       値引き: Math.round(q.discount ?? 0), 着手金_税抜: sumLines(dl), 検収書: "（添付してください）",
     }, q.staffEmail);

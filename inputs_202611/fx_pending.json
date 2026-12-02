@@ -9,8 +9,10 @@
    "date": "2026-11-20"
   },
   "provisional_jpy": 1260,
-  "status": "明細の円額待ち",
-  "receipt_mail": "https://mail.google.com/mail/?authuser=sawada@yadokari.net#all/thread-f:1882411264699461220"
+  "status": "済（12/2 明細 ¥1,349、1USD=166.13）",
+  "receipt_mail": "https://mail.google.com/mail/?authuser=sawada@yadokari.net#all/thread-f:1882411264699461220",
+  "jpy": 1349,
+  "statement": "inputs_202611/supplements/card_github_1120.png"
  },
  {
   "date": "2026-11-25",
@@ -46,6 +48,8 @@
    "date": "2026-11-02"
   },
   "provisional_jpy": 1085,
-  "status": "明細の円額待ち"
+  "status": "済（12/2 明細 ¥1,145、1USD=163.699）",
+  "jpy": 1145,
+  "statement": "inputs_202611/supplements/card_render_1102.png"
  }
 ]

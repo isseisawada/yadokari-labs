@@ -8,9 +8,12 @@
       "date": "2026-11-20"
     },
     "set": {
-      "amount": 1260
+      "amount": 1349,
+      "sub_receipt_paths": [
+        "inputs_202611/supplements/card_github_1120.png"
+      ]
     },
-    "_todo": "仮の円額（$8.12×約155円）。カード明細（Visa 3857）の円の引き落とし額が分かったら amount を直し、明細画像を sub_receipt_paths に"
+    "_source": "カード明細 12/2"
   },
   {
     "match": {
@@ -137,5 +140,57 @@
       ]
     },
     "_source": "8% ¥1,550 / 10% ¥5（袋）"
+  },
+  {
+    "match": {
+      "vendor": "Render"
+    },
+    "set": {
+      "amount": 1145,
+      "sub_receipt_paths": [
+        "inputs_202611/supplements/card_render_1102.png"
+      ]
+    },
+    "_source": "カード明細 12/2"
+  },
+  {
+    "match": {
+      "receipt_path": "chat_20261202_IMG_1411"
+    },
+    "set": {
+      "participants": [
+        "みつぼしあずみ"
+      ],
+      "external": true,
+      "guessed": false
+    },
+    "_source": "澤田さんが freee で修正 12/2"
+  },
+  {
+    "match": {
+      "receipt_path": "chat_20261202_IMG_1412"
+    },
+    "set": {
+      "participants": [
+        "たかはしこういちろう"
+      ],
+      "external": true,
+      "guessed": false
+    },
+    "_source": "澤田さんが freee で修正 12/2（社内/社外は未確認）"
+  },
+  {
+    "match": {
+      "receipt_path": "chat_20261202_IMG_1414"
+    },
+    "set": {
+      "participants": [
+        "うえだようすけ",
+        "せきあい"
+      ],
+      "external": true,
+      "guessed": false
+    },
+    "_source": "澤田さんが freee で修正 12/2"
   }
 ]

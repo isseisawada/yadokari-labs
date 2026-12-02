@@ -23,6 +23,17 @@
     "receipt_path": "inputs_202611/web_receipts/Render_Receipt-2112-4553.pdf"
   },
   {
+    "date": "2026-11-03",
+    "vendor": "タイムズ金沢八景駅前 駐車場",
+    "amount": 600,
+    "kind": "receipt",
+    "account": "駐車場",
+    "description": "",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1423.jpg"
+  },
+  {
     "date": "2026-11-06",
     "kind": "suica",
     "from": "逗子",
@@ -81,6 +92,50 @@
     "participants": [],
     "invoice_number": "T2011501015896",
     "receipt_path": "inputs_202611/web_receipts/GO領収書_20261106_2254.pdf"
+  },
+  {
+    "date": "2026-11-07",
+    "vendor": "不入斗公園第1駐車場",
+    "amount": 450,
+    "kind": "receipt",
+    "account": "駐車場",
+    "description": "",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1433.jpg"
+  },
+  {
+    "date": "2026-11-07",
+    "vendor": "apollostation エスビー石油 逗子桜山",
+    "amount": 6045,
+    "kind": "receipt",
+    "account": "ガソリン",
+    "description": "",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1432.jpg"
+  },
+  {
+    "date": "2026-11-11",
+    "vendor": "マイパーキング逗子駅前",
+    "amount": 100,
+    "kind": "receipt",
+    "account": "駐車場",
+    "description": "",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1436.jpg"
+  },
+  {
+    "date": "2026-11-11",
+    "vendor": "タイムズ逗子・葉山駅前第3 駐車場",
+    "amount": 220,
+    "kind": "receipt",
+    "account": "駐車場",
+    "description": "",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1431.jpg"
   },
   {
     "date": "2026-11-13",
@@ -220,6 +275,39 @@
     "receipt_path": "inputs_202611/web_receipts/github-isseisawada-receipt-2026-11-20.pdf"
   },
   {
+    "date": "2026-11-21",
+    "vendor": "星川2丁目パーキング",
+    "amount": 1400,
+    "kind": "receipt",
+    "account": "駐車場",
+    "description": "",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1434.jpg"
+  },
+  {
+    "date": "2026-11-23",
+    "vendor": "ENEOS エス・ビー石油 逗子SS",
+    "amount": 6011,
+    "kind": "receipt",
+    "account": "ガソリン",
+    "description": "",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1426.jpg"
+  },
+  {
+    "date": "2026-11-24",
+    "vendor": "SKパーキング",
+    "amount": 400,
+    "kind": "receipt",
+    "account": "駐車場",
+    "description": "",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1424.jpg"
+  },
+  {
     "date": "2026-11-26",
     "kind": "suica",
     "from": "逗子",
@@ -259,6 +347,18 @@
     "receipt_path": "inputs_202611/web_receipts/kissandfly_8ZEBN5Z3_HND-KMJ_20261126.pdf"
   },
   {
+    "date": "2026-11-26",
+    "vendor": "熊本ワシントンホテルプラザ",
+    "amount": 28300,
+    "kind": "receipt",
+    "account": "宿泊費",
+    "description": "",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1427.jpg",
+    "trip": "熊本出張"
+  },
+  {
     "date": "2026-11-27",
     "vendor": "Uber（タクシー・熊本市内）",
     "amount": 900,
@@ -268,6 +368,54 @@
     "participants": [],
     "invoice_number": "",
     "receipt_path": "inputs_202611/web_receipts/Uber_receipt_70e18d3d.pdf"
+  },
+  {
+    "date": "2026-11-27",
+    "vendor": "パスート24熊本中央 駐車場",
+    "amount": 1300,
+    "kind": "receipt",
+    "account": "駐車場",
+    "description": "熊本出張：駐車場利用",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1430.jpg",
+    "trip": "熊本出張"
+  },
+  {
+    "date": "2026-11-28",
+    "vendor": "パスート24辛島公園 駐車場",
+    "amount": 200,
+    "kind": "receipt",
+    "account": "駐車場",
+    "description": "熊本出張：駐車場利用",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1435.jpg",
+    "trip": "熊本出張"
+  },
+  {
+    "date": "2026-11-28",
+    "vendor": "タイムズ北栄通 駐車場",
+    "amount": 600,
+    "kind": "receipt",
+    "account": "駐車場",
+    "description": "熊本出張：駐車場利用",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1429.jpg",
+    "trip": "熊本出張"
+  },
+  {
+    "date": "2026-11-28",
+    "vendor": "The!PARKING24（メイワライフリード）駐車場",
+    "amount": 1200,
+    "kind": "receipt",
+    "account": "駐車場",
+    "description": "熊本出張：駐車場利用",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1428.jpg",
+    "trip": "熊本出張"
   },
   {
     "date": "2026-11-29",
@@ -287,5 +435,29 @@
     "participants": [],
     "invoice_number": "",
     "receipt_path": "inputs_202611/web_receipts/kissandfly_IEDVXWEP_KMJ-HND_20261129.pdf"
+  },
+  {
+    "date": "2026-11-29",
+    "vendor": "The!PARKING24（メイワライフリード）駐車場",
+    "amount": 1500,
+    "kind": "receipt",
+    "account": "駐車場",
+    "description": "熊本出張：駐車場利用",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1437.jpg",
+    "trip": "熊本出張"
+  },
+  {
+    "date": "2026-11-29",
+    "vendor": "IDEMITSU 西原SS（TOKOアクロモビリティ）ガソリン",
+    "amount": 1962,
+    "kind": "receipt",
+    "account": "ガソリン",
+    "description": "熊本出張",
+    "participants": [],
+    "invoice_number": "",
+    "receipt_path": "inputs_202611/receipts/chat_20261202_IMG_1425.jpg",
+    "trip": "熊本出張"
   }
 ]

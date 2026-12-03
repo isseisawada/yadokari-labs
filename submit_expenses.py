@@ -264,7 +264,7 @@ def build_description(entry: dict, dec: Decision) -> str:
             if dec.label == "オフィスブース":
                 desc = f"打ち合わせ：{names}　{desc}"
             else:
-                sep = "：" if label.startswith("接待交際費") else "　"
+                sep = "：" if (label.startswith("接待交際費") or dec.tid == T_GIFT) else "　"  # 手土産もコロン（2026-12 澤田さん修正）
                 desc = f"{desc}{sep}{names}"
     if entry.get("shareholder"):
         tail = f"株主{entry['shareholder']}親睦のため"
@@ -554,7 +554,7 @@ def main():
         n += 1
         note = ""   # 「電車交通費は申請Xにまとめています。」は不要（2026年9月分で澤田さんが削除）
         plan.append((f"経費精算申請{n}/{total_batches}",
-                     f"{args.year}年{args.month}月分 経費精算 {len(b)}件 合計¥{sum(int(e['amount']) for e in b):,}。{note}",
+                     f"{args.year}年{args.month}月分 経費精算{note}",
                      b, False))
 
     # 25日に作った下書きベース（inputs_YYYYMM/freee_apps.json の base_ids）があれば、新規作成せずにそこへ入れる

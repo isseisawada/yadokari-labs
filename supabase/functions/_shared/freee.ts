@@ -92,11 +92,13 @@ export async function findPartner(name: string): Promise<number | null> {
   return r.partners.find((p) => p.name === name)?.id ?? null;
 }
 
-/** セグメント1（製作番号＝案件番号）を作る */
-export async function createProjectTag(projectNo: string, dealName: string): Promise<number> {
-  if (freeeMock()) return mock("freee_segment_tag", { name: projectNo, shortcut1: dealName.slice(0, 20) });
+/** セグメント1（案件ID）のタグを作る。名前は「案件番号｜案件名」、略称は取引先名（コーポの方針 11/27） */
+export async function createProjectTag(projectNo: string, dealName: string, customer: string): Promise<number> {
+  // shortcut: タグ名は30文字で切る（freee の上限に合わせた安全側の長さ）。案件名が長いと後ろが切れる
+  const body = { name: `${projectNo}｜${dealName}`.slice(0, 30), description: "見積連携", shortcut1: customer.slice(0, 20) };
+  if (freeeMock()) return mock("freee_segment_tag", body);
   const r = await fr<{ segment_tag: { id: number } }>("POST", "https://api.freee.co.jp/api/1/segments/1/tags", {
-    company_id: COMPANY_ID, name: projectNo, description: "HubSpot連携", shortcut1: dealName.slice(0, 20),
+    company_id: COMPANY_ID, ...body,
   });
   return r.segment_tag.id;
 }

@@ -1,5 +1,5 @@
 // 受注〜納品〜請求の流れの入口（定期実行・テストページから呼ぶ）
-import { cors, db, json } from "../_shared/env.ts";
+import { cors, db, json, requireStaff } from "../_shared/env.ts";
 import { bakurakuMock, listForms, mockDecide } from "../_shared/bakuraku.ts";
 import { poll, startOrder } from "../_shared/flow.ts";
 import { finishLogin, freeeMock, loginUrl } from "../_shared/freee.ts";
@@ -62,7 +62,10 @@ Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response(null, { headers: cors });
   if (req.method === "GET") return await freeeLogin(new URL(req.url));
   try {
-    return json(await handle(await req.json()));
+    const b = await req.json();
+    // poll（承認された申請を先に進めるだけ）は毎朝の自動の確認から鍵なしで呼ぶ。それ以外はログインした社員だけ
+    if (b.action !== "poll") await requireStaff(req);
+    return json(await handle(b));
   } catch (e) {
     console.error(e);
     return json({ error: e instanceof Error ? e.message : String(e) }, 400);

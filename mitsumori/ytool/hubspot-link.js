@@ -43,10 +43,14 @@
   function call(body, fn) {
     body.ns = NS;
     if (DEMO) return demo(body);
-    return fetch(FN + (fn || 'quote-hubspot'), {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', apikey: SUPABASE_KEY, Authorization: 'Bearer ' + SUPABASE_KEY },
-      body: JSON.stringify(body),
+    // ログインの鍵（@yadokari.net の Google ログイン）を付けて呼ぶ。連携の入口はこれで社員だけに絞っている
+    var tokenP = (typeof sb !== 'undefined' && sb) ? sb.auth.getSession().then(function (r) { return r.data.session && r.data.session.access_token; }) : Promise.resolve(null);
+    return tokenP.then(function (t) {
+      return fetch(FN + (fn || 'quote-hubspot'), {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', apikey: SUPABASE_KEY, Authorization: 'Bearer ' + (t || SUPABASE_KEY) },
+        body: JSON.stringify(body),
+      });
     }).then(function (r) { return r.json(); }).then(function (j) {
       if (j.error) throw new Error(j.error);
       return j;

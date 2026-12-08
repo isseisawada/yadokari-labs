@@ -82,7 +82,8 @@ async function advance(f: Flow, step: ReturnType<typeof nextStep>) {
   if (step === "on_ordered") {
     const partner = await findPartner(q.customerName ?? "");
     if (!partner) throw new Error(`freee に取引先「${q.customerName}」がありません。コーポレートで登録してください（登録されたら自動で続きます）`);
-    const tag = f.freee_segment_tag_id ?? await createProjectTag(f.project_no, q.customerName ?? "");
+    const tag = f.freee_segment_tag_id ??
+      await createProjectTag(f.project_no, (await getDeal(f.hubspot_deal_id)).properties.dealname || q.customerName || "", q.customerName ?? "");
     let depositId = f.deposit_invoice_id;
     const dl = depositLines(q, t);
     if (dl.length && !depositId) {

@@ -6,6 +6,15 @@ const list = (k: string) => (Deno.env.get(k) ?? "").split(",").map((s) => s.trim
 
 export const db = () => createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
 
+/** 呼んだ人が @yadokari.net でログインしているかを確かめる（見積もり画面のログインの鍵を受け取る） */
+export async function requireStaff(req: Request): Promise<string> {
+  const token = (req.headers.get("authorization") ?? "").replace(/^Bearer\s+/i, "");
+  const { data } = token ? await db().auth.getUser(token) : { data: { user: null } };
+  const email = data.user?.email ?? "";
+  if (!/@yadokari\.net$/i.test(email)) throw new Error("YADOKARI の Google アカウント（@yadokari.net）でログインしてから使ってください");
+  return email;
+}
+
 /**
  * テスト（ns=test）はテスト用パイプラインの取引にしか書き込まない。
  * 本番（ns=prod）は QUOTE_HUBSPOT_PROD=on にするまで動かない。

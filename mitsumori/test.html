@@ -707,6 +707,7 @@ function ytIco(e){ return '<svg class="yt-ic" aria-hidden="true"><use href="#i-'
       <option value="">全シリーズ</option>
       <option value="tinys">Tinys INSPIRATION</option>
       <option value="roadie">ROADIE</option>
+      <option value="deiry">DEIRY</option>
       <option value="chassis">シャーシ</option>
       <option value="broker">中古仲介車両</option>
       <option value="other">その他車両</option>
@@ -772,6 +773,7 @@ function ytIco(e){ return '<svg class="yt-ic" aria-hidden="true"><use href="#i-'
 const SERIES = [
   { id:'tinys', label:'Tinys INSPIRATION' },
   { id:'roadie', label:'ROADIE' },
+  { id:'deiry', label:'DEIRY' },
   { id:'broker', label:'中古仲介車両' },
   { id:'chassis', label:'シャーシ' },
   { id:'other', label:'その他車両' },
@@ -863,6 +865,39 @@ const ROADIE_MISC_OPTS = [
   { id:'rm4', name:'予備車検',     ico:'🔍', price:80000,  cost:0 },
   { id:'rm5', name:'設置費用',     ico:'🏗️', price:50000,  cost:0 },
 ];
+
+// ---- DEIRY（2026-12 販売開始。価格は「261216_DEIRY価格設定用原価資料」のセールス売価設定） ----
+const DEIRY_MODELS = [
+  { id:'d1', label:'水回りなし本体', shortLabel:'水回りなし', price:6900000, cost:4536017, size:'DEIRY', ico:'🏠' },
+];
+const DEIRY_GROUPS = [
+  { size:'DEIRY', models:['d1'] },
+];
+// water：水回り（1つでも選ぶと給排水が入る）／zosaku：その他造作（運搬＋諸経費が入る）／kitchen：キッチン（運搬＋諸経費の金額が変わる）
+const DEIRY_COMMON_OPTS = [
+  { id:'dc1', name:'トイレ', sub:'水回り', ico:'🛁', price:280000, cost:180000, water:true },
+  { id:'dc2', name:'シャワー＋脱衣', sub:'水回り', ico:'🛁', price:590000, cost:383800, water:true },
+  { id:'dc3', name:'キッチン', sub:'水回り・運搬・腰壁<br>小上がりL字化 込み', ico:'🛁', price:430000, cost:276700, water:true, kitchen:true },
+  { id:'dc4', name:'ロールスクリーン（上）', sub:'小上がり上部<br>ニチベイ ソフィ W2200×H2500', ico:'🪟', price:83000, cost:53500 },
+  { id:'dc5', name:'ロールスクリーン（窓）', sub:'小上がり窓<br>ニチベイ ソフィ W850×H1600', ico:'🪟', price:54000, cost:35000 },
+  { id:'dc6', name:'カップボード', sub:'その他造作', ico:'🪜', price:150000, cost:97500, zosaku:true },
+  { id:'dc7', name:'ソファ', sub:'その他造作', ico:'🪜', price:200000, cost:130000, zosaku:true },
+  { id:'dc8', name:'ベッド', sub:'その他造作', ico:'🛏️', price:465000, cost:300000, zosaku:true },
+];
+// 選んだ内容に合わせて自動で入る項目（手では切り替えない）
+const DEIRY_AUTO_OPTS = [
+  { id:'da1', name:'水回り給排水', sub:'水回りを選ぶと自動', ico:'🛁', price:145000, cost:94200,
+    when:(on) => on.water },
+  { id:'da2', name:'運搬諸経費', adminName:'運搬諸経費（キッチンなし）', sub:'キッチンなし・造作ありで自動', ico:'🚛', price:250000, cost:162500,
+    when:(on) => on.zosaku && !on.kitchen },
+  { id:'da3', name:'運搬諸経費', adminName:'運搬諸経費（キッチンあり）', sub:'キッチンあり・造作ありで自動', ico:'🚛', price:167000, cost:108500,
+    when:(on) => on.zosaku && on.kitchen },
+];
+function deiryAutoOn(o, s) {
+  const sel = DEIRY_COMMON_OPTS.filter(x => s.commonOpts[x.id]);
+  const on = { water: sel.some(x => x.water), zosaku: sel.some(x => x.zosaku), kitchen: sel.some(x => x.kitchen) };
+  return !isHidden(`commonOpt:${o.id}`) && o.when(on);
+}
 
 // その他車両 — 新車・実車 / 中古車両
 const OTHER_MODELS = [
@@ -1123,6 +1158,7 @@ let state = {
   // 距離別配送はシリーズごとに独立（transportIdx / transportCustom / transportCustomLabel）
   tinys:   { modelQtys:{}, sizeOpts:{}, commonOpts:{}, blindIdx:0, blindCount:1, miscOpts:{}, designLv:0, customOpts:[], transportIdx:0, transportCustom:0, transportCustomLabel:'' },
   roadie:  { modelQtys:{}, sizeOpts:{}, commonOpts:{}, miscOpts:{}, designLv:0, customOpts:[], transportIdx:0, transportCustom:0, transportCustomLabel:'' },
+  deiry:   { modelQtys:{}, commonOpts:{}, customOpts:[], transportIdx:0, transportCustom:0, transportCustomLabel:'' },
   chassis: { modelQtys:{}, opts:{} },
   other:   { modelQtys:{}, opts:{}, miscOpts:{}, customOpts:[], transportIdx:0, transportCustom:0, transportCustomLabel:'' },
   broker:  { modelQtys:{}, opts:{}, miscOpts:{}, customOpts:[], transportIdx:0, transportCustom:0, transportCustomLabel:'' },
@@ -1405,6 +1441,8 @@ const ADMIN_SECTIONS = {
   roadieSize:   { kind:'size', arr:ROADIE_SIZE_OPTS,       prefix:'sizeOpt', field:'name', sizes:['mini','6m','7.2m'] },
   roadieCommon: { kind:'opt',  arr:ROADIE_COMMON_OPTS,     prefix:'commonOpt', field:'name' },
   roadieMisc:   { kind:'opt',  arr:ROADIE_MISC_OPTS,       prefix:'misc',  field:'name' },
+  deiryModel:   { kind:'model',arr:DEIRY_MODELS,   groups:DEIRY_GROUPS,   prefix:'model', field:'label' },
+  deiryCommon:  { kind:'opt',  arr:DEIRY_COMMON_OPTS,      prefix:'commonOpt', field:'name' },
   chassisModel: { kind:'model',arr:CHASSIS_MODELS, groups:CHASSIS_GROUPS, prefix:'model', field:'label' },
   chassisOpt:   { kind:'opt',  arr:CHASSIS_OPTS,           prefix:'chopt', field:'name' },
   otherModel:   { kind:'model',arr:OTHER_MODELS,   groups:OTHER_GROUPS,   prefix:'model', field:'label' },
@@ -1603,7 +1641,7 @@ function buildHeader() {
     btn.onclick = () => { state.active = s.id; update(); };
     nav.appendChild(btn);
   });
-  const titles = { tinys:'Tinys INSPIRATION', roadie:'ROADIE', broker:'中古仲介車両', chassis:'シャーシ', other:'その他車両' };
+  const titles = { tinys:'Tinys INSPIRATION', roadie:'ROADIE', deiry:'DEIRY', broker:'中古仲介車両', chassis:'シャーシ', other:'その他車両' };
   document.getElementById('sbTitle').textContent = titles[state.active];
   setupSNavHint();
 }
@@ -1634,6 +1672,7 @@ function renderForm() {
   el.appendChild(renderCustomerCard());
   if (state.active === 'tinys')   renderTinys(el);
   if (state.active === 'roadie')  renderRoadie(el);
+  if (state.active === 'deiry')   renderDeiry(el);
   if (state.active === 'broker')  renderBroker(el);
   if (state.active === 'chassis') renderChassis(el);
   if (state.active === 'other')   renderOther(el);
@@ -1756,6 +1795,21 @@ function renderRoadie(el) {
 
   renderCustomOptsCard(s, el);
   renderDesignLevelCard(s, ROADIE_MODELS, el);
+}
+
+// ---- DEIRY ----
+function renderDeiry(el) {
+  const s = state.deiry;
+  el.appendChild(modelListGrouped('ベースモデルを選択', 'DEIRYシリーズからモデルを選択', DEIRY_GROUPS, DEIRY_MODELS, s));
+
+  const c3 = sectionCard('共通オプション', '給排水・運搬諸経費は、選んだ内容に合わせて自動で入ります');
+  const rows3 = div('opt-rows');
+  DEIRY_COMMON_OPTS.filter(notHiddenById('commonOpt')).forEach(opt => rows3.appendChild(toggleRow(opt, coPrice(opt), !!s.commonOpts[opt.id], false, v => { s.commonOpts[opt.id] = v; update(); })));
+  DEIRY_AUTO_OPTS.filter(notHiddenById('commonOpt')).forEach(opt => rows3.appendChild(toggleRow(opt, coPrice(opt), deiryAutoOn(opt, s), true, () => {})));
+  c3.appendChild(rows3);
+  el.appendChild(c3);
+
+  renderCustomOptsCard(s, el);
 }
 
 // ---- その他車両 ----
@@ -2192,6 +2246,20 @@ function collectLines() {
     sections.push({ title:'ROADIE', key:'roadie', lines });
   }
 
+  if (hasModel(state.deiry)) {
+    const s = state.deiry;
+    const tq = seriesQty(s);
+    const lines = [];
+    DEIRY_MODELS.forEach(m => {
+      const qty = s.modelQtys[m.id]||0; if (!qty) return;
+      lines.push({ name:`【ベース】DEIRY ${m.label}${ql(qty)}`, val:mPrice(m)*qty, cost:mCost(m)*qty, cls:'base' });
+    });
+    DEIRY_COMMON_OPTS.forEach(o => { if (s.commonOpts[o.id]) lines.push({ name:o.name+ql(tq), val:coPrice(o)*tq, cost:coCost(o)*tq }); });
+    DEIRY_AUTO_OPTS.forEach(o => { if (deiryAutoOn(o, s)) lines.push({ name:o.name+ql(tq), val:coPrice(o)*tq, cost:coCost(o)*tq }); });
+    (s.customOpts||[]).forEach(o => { if (o.name || o.price > 0) { const nm = (o.name || '（未記入）') + (o.qty > 1 ? `×${o.qty}` : ''); lines.push({ name:nm, val:(o.price||0) * (o.qty||1), cost: 0 }); } });
+    sections.push({ title:'DEIRY', key:'deiry', lines });
+  }
+
   if (hasModel(state.chassis)) {
     const s = state.chassis;
     const tq = seriesQty(s);
@@ -2256,6 +2324,7 @@ function collectLines() {
   const nonChassisSeries = [
     { key:'tinys',  label:'Tinys INSPIRATION', qty: seriesQty(state.tinys), has: hasModel(state.tinys) },
     { key:'roadie', label:'ROADIE',            qty: seriesQty(state.roadie), has: hasModel(state.roadie) },
+    { key:'deiry',  label:'DEIRY',             qty: seriesQty(state.deiry),  has: hasModel(state.deiry) },
     { key:'other',  label:'その他車両',        qty: seriesQty(state.other),  has: hasModel(state.other) },
     { key:'broker', label:'中古仲介車両',      qty: seriesQty(state.broker), has: hasModel(state.broker) },
   ].filter(s => s.has);
@@ -2347,17 +2416,18 @@ function updateSummary() {
   }
 
   // Progress
-  const anyModel = hasModel(state.tinys) || hasModel(state.roadie) || hasModel(state.chassis) || hasModel(state.other) || hasModel(state.broker);
+  const anyModel = hasModel(state.tinys) || hasModel(state.roadie) || hasModel(state.deiry) || hasModel(state.chassis) || hasModel(state.other) || hasModel(state.broker);
   const anyOpt = !!(
     Object.values(state.tinys.sizeOpts).some(Boolean) || Object.values(state.tinys.commonOpts).some(Boolean) || state.tinys.blindIdx > 0 || Object.values(state.tinys.miscOpts).some(Boolean) || state.tinys.designLv > 0 ||
     Object.values(state.roadie.sizeOpts).some(Boolean) || Object.values(state.roadie.commonOpts).some(Boolean) || Object.values(state.roadie.miscOpts).some(Boolean) || state.roadie.designLv > 0 ||
+    Object.values(state.deiry.commonOpts).some(Boolean) ||
     Object.values(state.chassis.opts||{}).some(Boolean) ||
     Object.values(state.other.opts||{}).some(Boolean) || Object.values(state.other.miscOpts||{}).some(Boolean) ||
     Object.values(state.broker.opts||{}).some(Boolean) || Object.values(state.broker.miscOpts||{}).some(Boolean)
   );
   const seriesHasTransport = (s) => s.transportIdx > 0 || (s.transportIdx === -1 && (s.transportCustom||0) > 0);
   const hasTransport =
-    seriesHasTransport(state.tinys) || seriesHasTransport(state.roadie) || seriesHasTransport(state.other) || seriesHasTransport(state.broker)
+    seriesHasTransport(state.tinys) || seriesHasTransport(state.roadie) || seriesHasTransport(state.deiry) || seriesHasTransport(state.other) || seriesHasTransport(state.broker)
     || state.ylwTransportIdx > 0 || state.chTransportIdx > 0
     || (state.ylwTransportIdx === -1 && (state.ylwTransportCustom||0) > 0)
     || (state.chTransportIdx === -1 && (state.chTransportCustom||0) > 0);
@@ -2417,6 +2487,7 @@ function resetAll() {
   const di = document.getElementById('discInput'); if (di) di.value = '';
   state.tinys   = { modelQtys:{}, sizeOpts:{}, commonOpts:{}, blindIdx:0, blindCount:1, miscOpts:{}, designLv:0, customOpts:[], transportIdx:0, transportCustom:0, transportCustomLabel:'' };
   state.roadie  = { modelQtys:{}, sizeOpts:{}, commonOpts:{}, miscOpts:{}, designLv:0, customOpts:[], transportIdx:0, transportCustom:0, transportCustomLabel:'' };
+  state.deiry   = { modelQtys:{}, commonOpts:{}, customOpts:[], transportIdx:0, transportCustom:0, transportCustomLabel:'' };
   state.chassis = { modelQtys:{}, opts:{} };
   state.other   = { modelQtys:{}, opts:{}, miscOpts:{}, customOpts:[], transportIdx:0, transportCustom:0, transportCustomLabel:'' };
   state.broker  = { modelQtys:{}, opts:{}, miscOpts:{}, customOpts:[], transportIdx:0, transportCustom:0, transportCustomLabel:'' };
@@ -2487,6 +2558,7 @@ function buildQuoteData(sections) {
     // 距離別配送はシリーズ state 内に含まれるため clone で自動的に保存される
     tinys: clone(state.tinys),
     roadie: clone(state.roadie),
+    deiry: clone(state.deiry),
     chassis: clone(state.chassis),
     other: clone(state.other || { modelQtys:{}, opts:{}, miscOpts:{} }),
     broker: clone(state.broker || { modelQtys:{}, opts:{}, miscOpts:{}, customOpts:[] }),
@@ -3087,6 +3159,7 @@ const ADMIN_TABS = [
   { id:'common',  label:'共通オプション' },
   { id:'tinys',   label:'Tinys INSPIRATION' },
   { id:'roadie',  label:'ROADIE' },
+  { id:'deiry',   label:'DEIRY' },
   { id:'broker',  label:'中古仲介車両' },
   { id:'chassis', label:'シャーシ' },
   { id:'other',   label:'その他車両' },
@@ -3215,6 +3288,20 @@ function renderAdmin() {
       html += priceRow(opt.name, '', `misc:${opt.id}:price`, `misc:${opt.id}:cost`, mxPrice(opt), mxCost(opt));
     });
     html += tableEndAdd('roadieMisc');
+  }
+
+  if (tab === 'deiry') {
+    html += tableStart('DEIRY｜ベースモデル', false);
+    DEIRY_MODELS.filter(m => !m._custom).forEach(m => {
+      html += priceRow(m.label, '', `model:${m.id}:price`, `model:${m.id}:cost`, mPrice(m), mCost(m));
+    });
+    html += tableEndAdd('deiryModel');
+
+    html += tableStart('DEIRY｜共通オプション', false);
+    [...DEIRY_COMMON_OPTS.filter(o => !o._custom), ...DEIRY_AUTO_OPTS].forEach(opt => {
+      html += priceRow(opt.adminName || opt.name, '', `commonOpt:${opt.id}:price`, `commonOpt:${opt.id}:cost`, coPrice(opt), coCost(opt));
+    });
+    html += tableEndAdd('deiryCommon');
   }
 
   if (tab === 'chassis') {
@@ -3393,6 +3480,8 @@ function uploadAdminCSV(event) {
     ROADIE_SIZE_OPTS.forEach(opt => ['mini','6m','7.2m'].forEach(sz => reg(opt.name, sz, `sizeOpt:${opt.id}:${sz}:price`, `sizeOpt:${opt.id}:${sz}:cost`, `sizeOpt:${opt.id}:${sz}:memo`)));
     ROADIE_COMMON_OPTS.forEach(opt => reg(opt.name, '', `commonOpt:${opt.id}:price`, `commonOpt:${opt.id}:cost`, `commonOpt:${opt.id}:memo`));
     ROADIE_MISC_OPTS.forEach(opt => reg(opt.name, '', `misc:${opt.id}:price`, `misc:${opt.id}:cost`, `misc:${opt.id}:memo`));
+    DEIRY_MODELS.forEach(m => reg(m.label, '', `model:${m.id}:price`, `model:${m.id}:cost`, `model:${m.id}:memo`));
+    [...DEIRY_COMMON_OPTS, ...DEIRY_AUTO_OPTS].forEach(opt => reg(opt.adminName || opt.name, '', `commonOpt:${opt.id}:price`, `commonOpt:${opt.id}:cost`, `commonOpt:${opt.id}:memo`));
     CHASSIS_MODELS.forEach(m => reg(m.label, '', `model:${m.id}:price`, `model:${m.id}:cost`, `model:${m.id}:memo`));
     CHASSIS_OPTS.forEach(opt => reg(opt.name, '', `chopt:${opt.id}:price`, `chopt:${opt.id}:cost`, `chopt:${opt.id}:memo`));
     TRANSPORT_OPTS.filter(t => t.idx > 0).forEach(t => reg(t.label, '', `transport:${t.idx}:price`, `transport:${t.idx}:cost`, `transport:${t.idx}:memo`));
@@ -3758,6 +3847,16 @@ function downloadAdminCSV() {
     mk: `misc:${opt.id}:memo`, price: mxPrice(opt), cost: mxCost(opt)
   })));
 
+  // DEIRY
+  addRows('DEIRY｜ベースモデル', DEIRY_MODELS.map(m => ({
+    label: m.label, size: '', pk: `model:${m.id}:price`, ck: `model:${m.id}:cost`,
+    mk: `model:${m.id}:memo`, price: mPrice(m), cost: mCost(m)
+  })));
+  addRows('DEIRY｜共通オプション', [...DEIRY_COMMON_OPTS, ...DEIRY_AUTO_OPTS].map(opt => ({
+    label: opt.adminName || opt.name, size: '', pk: `commonOpt:${opt.id}:price`, ck: `commonOpt:${opt.id}:cost`,
+    mk: `commonOpt:${opt.id}:memo`, price: coPrice(opt), cost: coCost(opt)
+  })));
+
   // Chassis Models
   addRows('シャーシ｜ベースモデル', CHASSIS_MODELS.map(m => ({
     label: m.label, size: '', pk: `model:${m.id}:price`, ck: `model:${m.id}:cost`,
@@ -3861,7 +3960,7 @@ function renderHistory() {
     return;
   }
 
-  const seriesLabel = { tinys:'Tinys INSPIRATION', roadie:'ROADIE', broker:'中古仲介車両', chassis:'シャーシ', other:'その他車両' };
+  const seriesLabel = { tinys:'Tinys INSPIRATION', roadie:'ROADIE', deiry:'DEIRY', broker:'中古仲介車両', chassis:'シャーシ', other:'その他車両' };
 
   list.innerHTML = filtered.map(qt => {
     const d = new Date(qt.createdAt);
@@ -3923,6 +4022,7 @@ function editQuote(id) {
   const withTransport = (o, d) => Object.assign({ transportIdx:0, transportCustom:0, transportCustomLabel:'' }, clone(o || d));
   state.tinys   = withTransport(fs.tinys,  { modelQtys:{}, sizeOpts:{}, commonOpts:{}, blindIdx:0, blindCount:1, miscOpts:{}, designLv:0, customOpts:[] });
   state.roadie  = withTransport(fs.roadie, { modelQtys:{}, sizeOpts:{}, commonOpts:{}, miscOpts:{}, designLv:0, customOpts:[] });
+  state.deiry   = withTransport(fs.deiry,  { modelQtys:{}, commonOpts:{}, customOpts:[] });
   state.chassis = clone(fs.chassis);
   state.other   = withTransport(fs.other,  { modelQtys:{}, opts:{}, miscOpts:{}, customOpts:[] });
   state.broker  = withTransport(fs.broker, { modelQtys:{}, opts:{}, miscOpts:{}, customOpts:[] });
@@ -4065,7 +4165,7 @@ function importHistoryCSV(event) {
         }
       });
       // 組み立て分の合計・シリーズを補完
-      const titleToKey = { 'Tinys INSPIRATION':'tinys', 'ROADIE':'roadie', '中古仲介車両':'broker', 'シャーシ':'chassis', 'その他車両':'other' };
+      const titleToKey = { 'Tinys INSPIRATION':'tinys', 'ROADIE':'roadie', 'DEIRY':'deiry', '中古仲介車両':'broker', 'シャーシ':'chassis', 'その他車両':'other' };
       built.forEach(q => {
         if (!q.totalPre) {
           let g = 0; q.sections.forEach(s => s.lines.forEach(l => g += l.val));

@@ -1,0 +1,38 @@
+{
+ "1a2781891208cf93": {
+  "date": "2026-12-15",
+  "from": "転送（Apple 領収書・NewsPicks 12/14 ¥1,400 Visa 5426）",
+  "saved": [
+   "inputs_202612/web_receipts/Apple_NewsPicks_202612.pdf"
+  ],
+  "note": "転送メール本文を PDF 化"
+ },
+ "1a25f0838dc65af2": {
+  "date": "2026-12-10",
+  "from": "noreply@tm.openai.com",
+  "saved": [
+   "inputs_202612/web_receipts/OpenAI_ChatGPTPlus_20261109.pdf"
+  ],
+  "note": "ChatGPT Plus 2026-11-09〜12-09 ¥3,000。支払カード不明（要確認）"
+ },
+ "1a25f086a8c3b21f": {
+  "date": "2026-12-10",
+  "from": "noreply@tm.openai.com",
+  "saved": [
+   "inputs_202612/web_receipts/OpenAI_ChatGPTPlus_20261209.pdf"
+  ],
+  "note": "ChatGPT Plus 2026-12-09〜2027-01-09 ¥3,000。支払カード不明（要確認）"
+ },
+ "1a294b4e0954da30": {
+  "date": "2026-12-20",
+  "from": "noreply@github.com",
+  "saved": [],
+  "note": "GitHub Actions $2.00（11月分）。Charged to Visa 2240＝会社カード → 対象外"
+ },
+ "1a22fc73f0134817": {
+  "date": "2026-12-01",
+  "from": "no-reply@telecube.jp",
+  "saved": [],
+  "note": "11/6 利用分。11月分で申請済み → 対象外"
+ }
+}

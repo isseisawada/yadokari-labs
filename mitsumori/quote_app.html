@@ -866,18 +866,18 @@ const ROADIE_MISC_OPTS = [
   { id:'rm5', name:'設置費用',     ico:'🏗️', price:50000,  cost:0 },
 ];
 
-// ---- DEIRY（2026-12 販売開始。価格は「261216_DEIRY価格設定用原価資料」のセールス売価設定） ----
+// ---- DEIRY（2026-12 販売開始。価格は「261216_DEIRY価格設定用原価資料」のセールス売価設定。運搬諸経費だけは 12/24 改定の「家具・運搬売価検討②（数量別）」） ----
 const DEIRY_MODELS = [
   { id:'d1', label:'水回りなし本体', shortLabel:'水回りなし', price:6900000, cost:4536017, size:'DEIRY', ico:'🏠' },
 ];
 const DEIRY_GROUPS = [
   { size:'DEIRY', models:['d1'] },
 ];
-// water：水回り（1つでも選ぶと給排水が入る）／zosaku：その他造作（運搬＋諸経費が入る）／kitchen：キッチン（運搬＋諸経費の金額が変わる）
+// water：水回り（1つでも選ぶと給排水が入る）／zosaku：その他造作＝家具（選んだ点数で運搬＋諸経費の金額が変わる。キッチンの有無は関係しない）
 const DEIRY_COMMON_OPTS = [
   { id:'dc1', name:'トイレ', sub:'水回り', ico:'🛁', price:280000, cost:180000, water:true },
   { id:'dc2', name:'シャワー＋脱衣', sub:'水回り', ico:'🛁', price:590000, cost:383800, water:true },
-  { id:'dc3', name:'キッチン', sub:'水回り・運搬・腰壁<br>小上がりL字化 込み', ico:'🛁', price:430000, cost:276700, water:true, kitchen:true },
+  { id:'dc3', name:'キッチン', sub:'水回り・運搬・腰壁<br>小上がりL字化 込み', ico:'🛁', price:430000, cost:276700, water:true },
   { id:'dc4', name:'ロールスクリーン（上）', sub:'小上がり上部<br>ニチベイ ソフィ W2200×H2500', ico:'🪟', price:83000, cost:53500 },
   { id:'dc5', name:'ロールスクリーン（窓）', sub:'小上がり窓<br>ニチベイ ソフィ W850×H1600', ico:'🪟', price:54000, cost:35000 },
   { id:'dc6', name:'カップボード', sub:'その他造作', ico:'🪜', price:150000, cost:97500, zosaku:true },
@@ -888,14 +888,17 @@ const DEIRY_COMMON_OPTS = [
 const DEIRY_AUTO_OPTS = [
   { id:'da1', name:'水回り給排水', sub:'水回りを選ぶと自動', ico:'🛁', price:145000, cost:94200,
     when:(on) => on.water },
-  { id:'da2', name:'運搬諸経費', adminName:'運搬諸経費（キッチンなし）', sub:'キッチンなし・造作ありで自動', ico:'🚛', price:250000, cost:162500,
-    when:(on) => on.zosaku && !on.kitchen },
-  { id:'da3', name:'運搬諸経費', adminName:'運搬諸経費（キッチンあり）', sub:'キッチンあり・造作ありで自動', ico:'🚛', price:167000, cost:108500,
-    when:(on) => on.zosaku && on.kitchen },
+  // 改定前の da2・da3（キッチン有無別）に残る価格の上書きを引き継がないよう、番号は新しくする
+  { id:'da4', name:'運搬諸経費（家具1点）', sub:'家具を1点選ぶと自動', ico:'🚛', price:154000, cost:100100,
+    when:(on) => on.zosaku === 1 },
+  { id:'da5', name:'運搬諸経費（家具2点）', sub:'家具を2点選ぶと自動', ico:'🚛', price:186000, cost:120900,
+    when:(on) => on.zosaku === 2 },
+  { id:'da6', name:'運搬諸経費（家具3点）', sub:'家具を3点選ぶと自動', ico:'🚛', price:218000, cost:141700,
+    when:(on) => on.zosaku === 3 },
 ];
 function deiryAutoOn(o, s) {
   const sel = DEIRY_COMMON_OPTS.filter(x => s.commonOpts[x.id]);
-  const on = { water: sel.some(x => x.water), zosaku: sel.some(x => x.zosaku), kitchen: sel.some(x => x.kitchen) };
+  const on = { water: sel.some(x => x.water), zosaku: sel.filter(x => x.zosaku).length };
   return !isHidden(`commonOpt:${o.id}`) && o.when(on);
 }
 
@@ -3299,7 +3302,7 @@ function renderAdmin() {
 
     html += tableStart('DEIRY｜共通オプション', false);
     [...DEIRY_COMMON_OPTS.filter(o => !o._custom), ...DEIRY_AUTO_OPTS].forEach(opt => {
-      html += priceRow(opt.adminName || opt.name, '', `commonOpt:${opt.id}:price`, `commonOpt:${opt.id}:cost`, coPrice(opt), coCost(opt));
+      html += priceRow(opt.name, '', `commonOpt:${opt.id}:price`, `commonOpt:${opt.id}:cost`, coPrice(opt), coCost(opt));
     });
     html += tableEndAdd('deiryCommon');
   }
@@ -3481,7 +3484,7 @@ function uploadAdminCSV(event) {
     ROADIE_COMMON_OPTS.forEach(opt => reg(opt.name, '', `commonOpt:${opt.id}:price`, `commonOpt:${opt.id}:cost`, `commonOpt:${opt.id}:memo`));
     ROADIE_MISC_OPTS.forEach(opt => reg(opt.name, '', `misc:${opt.id}:price`, `misc:${opt.id}:cost`, `misc:${opt.id}:memo`));
     DEIRY_MODELS.forEach(m => reg(m.label, '', `model:${m.id}:price`, `model:${m.id}:cost`, `model:${m.id}:memo`));
-    [...DEIRY_COMMON_OPTS, ...DEIRY_AUTO_OPTS].forEach(opt => reg(opt.adminName || opt.name, '', `commonOpt:${opt.id}:price`, `commonOpt:${opt.id}:cost`, `commonOpt:${opt.id}:memo`));
+    [...DEIRY_COMMON_OPTS, ...DEIRY_AUTO_OPTS].forEach(opt => reg(opt.name, '', `commonOpt:${opt.id}:price`, `commonOpt:${opt.id}:cost`, `commonOpt:${opt.id}:memo`));
     CHASSIS_MODELS.forEach(m => reg(m.label, '', `model:${m.id}:price`, `model:${m.id}:cost`, `model:${m.id}:memo`));
     CHASSIS_OPTS.forEach(opt => reg(opt.name, '', `chopt:${opt.id}:price`, `chopt:${opt.id}:cost`, `chopt:${opt.id}:memo`));
     TRANSPORT_OPTS.filter(t => t.idx > 0).forEach(t => reg(t.label, '', `transport:${t.idx}:price`, `transport:${t.idx}:cost`, `transport:${t.idx}:memo`));
@@ -3853,7 +3856,7 @@ function downloadAdminCSV() {
     mk: `model:${m.id}:memo`, price: mPrice(m), cost: mCost(m)
   })));
   addRows('DEIRY｜共通オプション', [...DEIRY_COMMON_OPTS, ...DEIRY_AUTO_OPTS].map(opt => ({
-    label: opt.adminName || opt.name, size: '', pk: `commonOpt:${opt.id}:price`, ck: `commonOpt:${opt.id}:cost`,
+    label: opt.name, size: '', pk: `commonOpt:${opt.id}:price`, ck: `commonOpt:${opt.id}:cost`,
     mk: `commonOpt:${opt.id}:memo`, price: coPrice(opt), cost: coCost(opt)
   })));
 
